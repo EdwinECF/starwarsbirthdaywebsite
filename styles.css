@@ -1,0 +1,96 @@
+body {
+    text-align: center;
+    font-family: "Science Gothic", sans-serif;
+    background: linear-gradient(#140152, #02010a);
+    color: #ffffff;
+}
+
+h1, h2, h3, h4, p {
+    text-shadow: 0 0 1px black;
+}
+
+#avatar-img {
+    width: 150px;
+    border-radius: 50%;
+    border: 6px solid #2a628f;
+    margin-bottom: 10px;
+}
+
+#bday-age {
+    background: #2a628f;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 5px 0 10px 0;
+}
+
+#bday-date {
+    margin: 0;
+    background: #2a628f;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gift-section {
+    margin-top: 50px;
+}
+
+.gift-title {
+    margin-bottom: 10px;
+}
+
+.gift-hint {
+    margin-top: 0;
+}
+
+#gift-img-cheers {
+    height: 200px;
+}
+
+.gift-img {
+    margin: 20px auto;
+    max-width: 400px;
+    height: 400px;
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url("images/galaxy.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#gift-img-yoda:hover {
+    background-image:url("images/yoda.gif");
+    background-size: cover;
+}
+
+#gift-img-storm:hover {
+    background-image: url("images/storm.gif");
+}
+
+#gift-img-train:hover {
+    background-image: url("images/train.gif");
+}
+
+#gift-img-rest:hover {
+    background-image: url("images/rest.gif");
+}
+
+#gift-img-engineer:hover {
+    background-image: url("images/engineer.gif");
+}
+
+#footer {
+    font-style: italic;
+    width: 400px;
+    margin: 40px auto 20px;
+}
+
+a {
+    color: white;
+}
